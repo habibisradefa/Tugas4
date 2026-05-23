@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Todo App</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900 flex justify-center items-center p-5">
+
+    <div class="w-full max-w-xl bg-white/10 backdrop-blur-lg border border-white/20 rounded-3xl shadow-2xl p-6">
+
+        <h1 class="text-4xl font-bold text-center text-white mb-6">
+            Todo-list
+        </h1>
+
+        <!-- Input -->
+        <div class="flex gap-3">
+
+            <input
+                id="todo-input"
+                type="text"
+                placeholder="Tambahkan tugas baru..."
+                class="flex-1 px-4 py-3 rounded-xl border border-gray-300 focus:ring-4 focus:ring-blue-500 outline-none">
+
+            <button
+                id="add-btn"
+                class="bg-blue-600 hover:bg-blue-700 text-white px-6 rounded-xl transition">
+                Add
+            </button>
+
+        </div>
+
+        <!-- Error -->
+        <p
+            id="error-message"
+            class="text-red-300 mt-2 hidden">
+            Input tidak boleh kosong!
+        </p>
+
+        <!-- Statistik -->
+        <div class="flex justify-between mt-5 text-white text-sm">
+
+            <span id="task-count">
+                0 Tugas
+            </span>
+
+            <span id="completed-count">
+                0 Selesai
+            </span>
+
+        </div>
+
+        <!-- Progress -->
+        <div class="w-full bg-white/20 rounded-full h-3 mt-3 mb-5">
+
+            <div
+                id="progress-bar"
+                class="bg-green-400 h-3 rounded-full transition-all duration-500"
+                style="width:0%">
+            </div>
+
+        </div>
+
+        <!-- Filter -->
+        <div class="flex justify-center gap-3 mb-6">
+
+            <button
+                id="all-btn"
+                class="filter-btn bg-white text-slate-800 px-4 py-2 rounded-lg font-semibold">
+                All
+            </button>
+
+            <button
+                id="active-btn"
+                class="filter-btn bg-white/20 text-white px-4 py-2 rounded-lg">
+                Active
+            </button>
+
+            <button
+                id="completed-btn"
+                class="filter-btn bg-white/20 text-white px-4 py-2 rounded-lg">
+                Completed
+            </button>
+
+        </div>
+
+        <!-- Todo List -->
+        <ul id="todo-list" class="space-y-3"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
